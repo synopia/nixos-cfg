@@ -33,6 +33,7 @@ in
     smoothScroll = mkBoolOpt true "Smooth scroll";
   };
 
+
   imports = [
     inputs.hjem.nixosModules.default
     (mkAliasOptionModule [ "hj" ] [ "hjem" "users" cfg.name ])
@@ -78,6 +79,19 @@ in
       LC_PAPER = cfg.extraLocale;
       LC_TELEPHONE = cfg.extraLocale;
       LC_TIME = cfg.extraLocale;
+    };
+
+    security.sudo = {
+      enable = true;
+      extraRules = [{
+        commands = [
+          {
+            command = "/usr/bin/setcap";
+            options = ["NOPASSWD"];
+          }
+        ];
+        groups = ["wheel"];
+      }];
     };
   };
 }

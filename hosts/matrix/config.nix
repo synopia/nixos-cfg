@@ -78,10 +78,10 @@ with self.lib;
     llm = enabled;
     loa-logs = {
       enable = true;
-      version = "1.51.3";
-      ninevehVersion = "1.51.1";
-      daemonHash = "sha256-5ZYz8vd5Is3SXg8X/7KCQ4Z+EndxE8bjJ4kn+rT4/GQ=";
-      appImageHash = "sha256-piTnFPEobUeG0JT7OGSmzkwY2iy+mMtbOhbNonMX8pI=";
+      version = "1.52.1";
+      ninevehVersion = "1.52.0";
+      daemonHash = "sha256-0b9tCBCBXdDRblZ+JKqYq7O1W27UEZkm4tFN1C7g+BA=";
+      appImageHash = "sha256-8e2CAs+C1dVT+ntor016D9pFT6NVVe24J+syDP6wJzs=";
     };
     a2tools = enabled // {
       # "github" = untouched upstream revision, "local" = the working checkout
