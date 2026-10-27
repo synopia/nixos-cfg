@@ -21,6 +21,7 @@ with lib;
     boot = {
       # kernelPackages = pkgs.linuxPackages_xanmod_latest;
       # kernelPackages = pkgs.linuxPackages;
+      # kernelPackages = pkgs.linuxKernel.packages.linux_7_3;
       kernelPackages = pkgs.cachyosKernels.linuxPackages-cachyos-latest-lto-zen4;
       kernel.sysctl = {
         "kernel.split_lock_mitigate" = 0;
