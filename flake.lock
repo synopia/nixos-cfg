@@ -10,7 +10,7 @@
         ]
       },
       "locked": {
-        "lastModified": 1793061802,
+        "lastModified": 1793090789,
         "narHash": "sha256-8VbyZyr+CRoaQUcpwcBqBjRr1qlTf1IL0/V6ZQK7wsc=",
         "path": "/home/synopia/Projects/1_Privat/A2Tools-DPS-Meter/packaging/nix",
         "type": "path"
@@ -23,11 +23,11 @@
     "a2tools-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793054711,
-        "narHash": "sha256-1oqhEu0Yc1xu4asBBNdVGpLIrPCfgz2bpBbXHvMDozU=",
+        "lastModified": 1793077128,
+        "narHash": "sha256-npsm9cuyRZb7Xb3upSRBnM8ldd3G3yDlHC8g1y4Kzjo=",
         "owner": "taengu",
         "repo": "A2Tools-DPS-Meter",
-        "rev": "8e43599d798c145bbb4e5826e0cb041d20b457d8",
+        "rev": "5c6f02cddd81ea1493295d76ef6adccc851da5d5",
         "type": "github"
       },
       "original": {
@@ -322,11 +322,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1793054588,
-        "narHash": "sha256-hlHjDm3ycSdP7ceMb5QFn/DN5lTKdea8Bydc7zJZkX4=",
+        "lastModified": 1793089324,
+        "narHash": "sha256-tdhyluBysLHDZPKno3KLCuXUT5U+pKjmXKYCbWTz+30=",
         "owner": "NousResearch",
         "repo": "hermes-agent",
-        "rev": "c714c42431e518fcd1c8870eff5c667d5de33b57",
+        "rev": "69f73ec5f11f5a945cc864f29c4e2ad2307eaec3",
         "type": "github"
       },
       "original": {
@@ -1085,11 +1085,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793024674,
-        "narHash": "sha256-XuCihFGu51wBr4GaO+RgNeP7nJ1iOZC/uss5FVtqOLI=",
+        "lastModified": 1793087587,
+        "narHash": "sha256-4xAK0J4YqR70359Z0EX6HZL0v9u9IvgIeK7GV7d8MY4=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "125a30d4f13e86200e704a013d17ac0ed88a8044",
+        "rev": "e5cd37db36c168e1f39520ee1cf48015c4e00fef",
         "type": "github"
       },
       "original": {
@@ -1145,11 +1145,11 @@
         "nixpkgs": "nixpkgs_7"
       },
       "locked": {
-        "lastModified": 1793062543,
-        "narHash": "sha256-oioVo339aSt2OLLCq0TiSM7hMdeQXx5au0w6anILTNg=",
+        "lastModified": 1793090635,
+        "narHash": "sha256-v5qNnOSCbK9A8DWUxSls7XFz3ouYJwT/LQ1AmrD2Pe4=",
         "owner": "nix-community",
         "repo": "nur",
-        "rev": "627fc9f656b7f50ba569da1b8a2104b851d33ee7",
+        "rev": "d1afd91c56d36ae5ab688736e6a9516bf2436ec8",
         "type": "github"
       },
       "original": {
