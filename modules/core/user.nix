@@ -60,6 +60,19 @@ in
       extraGroups = cfg.extraGroups;
       home = cfg.homeDirectory;
       uid = 1000;
+      autoSubUidGidRange = false;
+      subUidRanges = [
+        {
+          startUid = 100000;
+          count = 1048576;
+        }
+      ];
+      subGidRanges = [
+        {
+          startGid = 100000;
+          count = 1048576;
+        }
+      ];
     };
     environment.sessionVariables = {
       XDG_CONFIG_HOME = "$HOME/.config";

@@ -87,8 +87,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    hermes-agent.url = "github:NousResearch/hermes-agent";
-
     hjem = {
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -120,8 +118,8 @@
     };
 
     nix-cachyos-kernel = {
-      # url = "github:xddxdd/nix-cachyos-kernel/release";
-      url = "github:xddxdd/nix-cachyos-kernel/b1332396df6e880d7e3b6b451c6a74132ce8cf66";
+      url = "github:xddxdd/nix-cachyos-kernel/release";
+      # url = "github:xddxdd/nix-cachyos-kernel/b1332396df6e880d7e3b6b451c6a74132ce8cf66";
     };
 
     alejandra = {
@@ -140,6 +138,11 @@
     };
 
     niri.url = "github:sodiboo/niri-flake";
+
+    proton-ge = {
+      url = "github:Daaboulex/proton-ge-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     noctalia = {
       url = "github:noctalia-dev/noctalia";

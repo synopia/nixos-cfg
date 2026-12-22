@@ -19,6 +19,9 @@ in
       openFirewall = true;
     };
 
+    environment.systemPackages = with pkgs; [
+      simple-scan
+    ];
     hardware.printers = {
       ensurePrinters = [
         {
@@ -34,6 +37,7 @@ in
     hardware.sane = {
       enable = true;
       extraBackends = [ pkgs.sane-airscan ];
+      disabledDefaultBackends = [ "escl" ];
     };
     # services.printing = {
       # enable = true;

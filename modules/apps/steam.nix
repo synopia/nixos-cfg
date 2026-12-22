@@ -3,6 +3,7 @@
   config,
   self,
   lib,
+  inputs,
   ...
 }:
 with lib;
@@ -14,11 +15,20 @@ in
   options.cfg.apps.steam = {
     enable = mkEnableOption "Steam";
   };
-
+  imports = [
+    {
+      nixpkgs.overlays = [
+        inputs.proton-ge.overlays.default
+      ];
+    }
+  ];
   config = mkIf cfg.enable {
     environment.systemPackages = with pkgs; [ mediainfo mkvtoolnix mangohud ];
     programs.gpu-screen-recorder = enabled;
-    programs.steam = enabled;
+    programs.steam = {
+      enable = true;
+      extraCompatPackages = [ pkgs.proton-ge ];
+    };
     programs.gamescope = enabled;
   };
 }

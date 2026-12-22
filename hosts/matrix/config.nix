@@ -59,7 +59,6 @@ with self.lib;
   cfg.apps = {
     vlc = enabled;
     browsers = {
-      brave = enabled;
       chromium = enabled;
       firefox = enabled;
       google-chrome = enabled;
@@ -76,13 +75,13 @@ with self.lib;
     pinta = enabled;
     pdfarranger = enabled;
     llm = enabled;
-    loa-logs = {
-      enable = true;
-      version = "1.52.1";
-      ninevehVersion = "1.52.0";
-      daemonHash = "sha256-0b9tCBCBXdDRblZ+JKqYq7O1W27UEZkm4tFN1C7g+BA=";
-      appImageHash = "sha256-8e2CAs+C1dVT+ntor016D9pFT6NVVe24J+syDP6wJzs=";
-    };
+    # loa-logs = {
+    #   enable = true;
+    #   version = "1.52.1";
+    #   ninevehVersion = "1.52.0";
+    #   daemonHash = "sha256-0b9tCBCBXdDRblZ+JKqYq7O1W27UEZkm4tFN1C7g+BA=";
+    #   appImageHash = "sha256-8e2CAs+C1dVT+ntor016D9pFT6NVVe24J+syDP6wJzs=";
+    # };
     a2tools = enabled // {
       # "github" = untouched upstream revision, "local" = the working checkout
       # at cfg.apps.a2tools.localSource (uncommitted modifications included).

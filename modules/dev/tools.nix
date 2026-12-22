@@ -27,6 +27,7 @@ in
       ]))
       uv
       libGL
+      libqalculate
     ];
     hj.packages = with pkgs; [
       devenv

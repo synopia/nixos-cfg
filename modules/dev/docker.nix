@@ -21,6 +21,14 @@ in
       rootless = {
         enable = true;
         setSocketVariable = true;
+        daemon.settings = {
+          "default-address-pools" = [
+            {
+              base = "172.16.0.0/12";
+              size = 24;
+            }
+          ];
+        };
       };
 
       # Periodically remove unused layers while retaining recent build cache.

@@ -20,7 +20,7 @@ in
     jq
     tree
     git
-    dgop
+    dux-gop
     parted
     ffmpeg
   ];
